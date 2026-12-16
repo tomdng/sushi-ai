@@ -1,2 +1,2 @@
 [build.environment]
-    NODE_VERSION="v18.16.0"
+    NODE_VERSION="24"
