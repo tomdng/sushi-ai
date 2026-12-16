@@ -21,8 +21,8 @@ One big thing is that I still need to do is to integrate a Content Management Sy
 
 ### Requirements
 
-- NodeJS
-- Yarn Package Manager
+- NodeJS 24 (LTS)
+- [pnpm](https://pnpm.io/installation)
 - Git
 
 ### Instructions
@@ -42,11 +42,11 @@ cd sushi-ai
 Install all dependencies
 
 ```
-yarn install
+pnpm install
 ```
 
 Now run the project! You should see a browser window pop up. If not, go to http://localhost:3000/.
 
 ```
-yarn run
+pnpm develop
 ```
